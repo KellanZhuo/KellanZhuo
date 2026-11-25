@@ -1,0 +1,39 @@
+# Hi, I'm Kellan Zhuo (卓凯珩) 👋
+
+**CS Senior @ Beijing Institute of Technology (985)** · **NUSRI-CQ × NUS 3+1+1 Computer Engineering**  
+Focusing on **AI Product Management**, **LLM Application Engineering**, and **AI Evaluation (Eval)**
+
+---
+
+### About Me
+
+- 🎓 **Education**: B.Eng. in Computer Science at **Beijing Institute of Technology** (`2023–2027`); currently completing senior-year bridging courses & FYP at **NUS (Chongqing) Research Institute (NUSRI-CQ)** under the **NUS 3+1+1** program (prospective M.Sc. in Computer Engineering @ NUS).
+- 💼 **Industry Experience**: Former AI Product & Application Intern at **SinoBase** — worked on **「蒲公英」**, a B2B AI marketing & **GEO (Generative Engine Optimization)** automation platform (multi-platform PC automation, anti-bot fault-tolerance design, and a multimodal video-blog pipeline combining **Qwen + Alibaba TTS + Kling**).
+- 🔬 **Current Research (NUSRI CEG 311 FYP)**: *AI-Based Direct Text Extraction from TEMPEST Images* — data quality auditing (`600` lab pages + `3,491` public pairs), DRUNet/EMA baseline evaluation, PSNR-vs-CER metric mismatch analysis, and controlled Bad Case diagnostics on 10pt small-font OCR.
+- ⚡ **Builder Mindset**: Strong **Vibe Coding & AI-assisted prototyping** workflow (Claude / ChatGPT / Gemini / Codex) — bridging user pain points, evaluation rigor, and shippable full-stack prototypes.
+
+---
+
+### Featured Live Projects
+
+| Project | Role & Highlights | Tech Stack | Live Demo |
+|---|---|---|---|
+| [**BoardGame Ark · 桌游方舟**](https://github.com/KellanZhuo/boardgame-ark) | **NUS SWS 2nd / 15 Teams** · Personalized board-game recommender (`29,506` BGG titles, 4-step cold-start wizard, 60% Content + 40% CF hybrid engine, two-tier fallback filtering, `NDCG@12 = 0.7267`) | `Python` `Flask` `Scikit-learn` `SQLite` `Docker` | 🚀 *Deploying on HF Spaces* |
+| [**Resource Forum Admin · B 端内容治理中后台**](https://github.com/KellanZhuo/resource-forum-admin) | 6-module B2B content governance console (audit workflow, RBAC & 401 session guard, two-level category validation, normative tag governance, risk config & audit logs) | `React 19` `TypeScript` `Vite` `Ant Design` `Vitest` | 🌐 [**Live Interactive Demo**](https://kellanzhuo.github.io/resource-forum-admin/) |
+
+> 🚧 **Next Up (In Progress)**: Shipping an end-to-end **Personal AI Agent** featuring Context Engineering, Long-term Memory, Tool Calling, RAG, and an automated Evaluation Dashboard.
+
+---
+
+### Core Stack & AI Capabilities
+
+- **AI Product & LLM Engineering**: `GEO` · `RAG` · `Agent` · `Prompt Engineering` · `AI Evaluation (Eval)` · `Multimodal Pipelines` · `PEFT / LoRA`
+- **Development & Data**: `Python` · `TypeScript` · `React` · `Flask` · `PyTorch` · `Scikit-learn` · `SQL / SQLite` · `Docker` · `Git`
+- **AI-Native Workflow**: `Claude` · `ChatGPT` · `Gemini` · `Codex` · `Vitest`
+
+---
+
+### Contact
+
+- 📧 Email: `2858756736@qq.com`
+- 📍 Based in Chongqing, China (Open to **Remote AI Product / AI Engineering Internships**, available `2026.12 – 2027.03`)
