@@ -18,7 +18,7 @@ Focusing on **AI Product Management**, **LLM Application Engineering**, and **AI
 
 | Project | Role & Highlights | Tech Stack | Live Demo |
 |---|---|---|---|
-| [**BoardGame Ark · 桌游方舟**](https://github.com/KellanZhuo/boardgame-ark) | **NUS SWS 2nd / 15 Teams** · Personalized board-game recommender (`29,506` BGG titles, 4-step cold-start wizard, 60% Content + 40% CF hybrid engine, two-tier fallback filtering, `NDCG@12 = 0.7267`) | `Python` `Flask` `Scikit-learn` `SQLite` `Docker` | 🚀 *Deploying on HF Spaces* |
+| [**BoardGame Ark · 桌游方舟**](https://github.com/KellanZhuo/boardgame-ark) | **NUS SWS 2nd / 15 Teams** · Personalized board-game recommender (`29,506` BGG titles, 4-step cold-start wizard, 60% Content + 40% CF hybrid engine, two-tier fallback filtering, `NDCG@12 = 0.7267`) | `Python` `Flask` `Scikit-learn` `SQLite` `Docker` | 🌐 [**Live Interactive Demo**](https://boardgame-ark.onrender.com) |
 | [**Resource Forum Admin · B 端内容治理中后台**](https://github.com/KellanZhuo/resource-forum-admin) | 6-module B2B content governance console (audit workflow, RBAC & 401 session guard, two-level category validation, normative tag governance, risk config & audit logs) | `React 19` `TypeScript` `Vite` `Ant Design` `Vitest` | 🌐 [**Live Interactive Demo**](https://kellanzhuo.github.io/resource-forum-admin/) |
 
 > 🚧 **Next Up (In Progress)**: Shipping an end-to-end **Personal AI Agent** featuring Context Engineering, Long-term Memory, Tool Calling, RAG, and an automated Evaluation Dashboard.
