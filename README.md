@@ -35,4 +35,4 @@ Focusing on **AI Product Management**, **LLM Application Engineering**, and **AI
 ### Contact
 
 - 📧 Email: `2858756736@qq.com`
-- 📍 Based in Chongqing, China (Open to **Remote AI Product / AI Engineering Internships**, available `2026.12 – 2027.03`)
+- 📍 Based in Chongqing / Beijing, China (Open to **On-site or Remote AI Product / AI Engineering Internships**, 3 months: `2026.12 – 2027.03`)
